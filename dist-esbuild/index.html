@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="SUPER DAY — Longevity, Prescribed. Premium telehealth protocols for NAD+, Sermorelin, and metabolic health." />
+    <title>SUPER DAY — Longevity, Prescribed.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@400&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/index.css" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module">
+      import('/assets/index.js?v=2').catch((error) => {
+        console.error(error)
+        document.body.insertAdjacentHTML(
+          'beforeend',
+          `<pre style="padding:16px;color:#fff;background:#900;white-space:pre-wrap">${error.stack || error.message}</pre>`,
+        )
+      })
+    </script>
+  </body>
+</html>
